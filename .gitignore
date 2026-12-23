@@ -1,0 +1,27 @@
+# Gradle & Build outputs
+.gradle/
+**/build/
+/captures
+.externalNativeBuild
+.cxx
+
+# Kotlin compiler sessions
+.kotlin/
+
+# Local configuration & secrets
+local.properties
+*.jks
+*.keystore
+
+# Android Studio / IntelliJ IDEA
+*.iml
+.idea/
+
+# Profiling & generated binaries
+*.hprof
+*.apk
+*.aab
+
+# OS files
+.DS_Store
+Thumbs.db
